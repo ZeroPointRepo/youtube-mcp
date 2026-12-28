@@ -23,6 +23,7 @@
   <a href="https://transcriptapi.com/docs"><img src="https://img.shields.io/badge/Docs-API_Reference-06B6D4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Docs"/></a>
   <a href="https://transcriptapi.com/swagger"><img src="https://img.shields.io/badge/Swagger-Try_API-85EA2D?style=for-the-badge&logo=swagger&logoColor=white" alt="Swagger"/></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-4CAF50?style=for-the-badge" alt="MIT License"/></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-zeropointrepo-youtube-mcp-58962277"><img src="https://mcp-index.tensorblock.co/v1/servers/github-zeropointrepo-youtube-mcp-58962277/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 > **Powering 15M+ transcripts every month** · 500K+ transcripts processed daily · 49ms median response time
